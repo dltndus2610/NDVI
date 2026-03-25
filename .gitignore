@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Data and Outputs (Large files)
+ProcessedOutputs/
+ProcessedOutputs_Mosaic/
+L3A_*/
+남한산성/
+"식물원 국토정보영상"/
+*.tif
+*.vrt
+*.zip
+*.log
+*.ini
+*.png
+*.qgz
+*.qml
+*.pdf
+
+# IDEs
+.vscode/
+.idea/
+.gemini/
